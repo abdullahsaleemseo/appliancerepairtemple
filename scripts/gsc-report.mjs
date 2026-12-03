@@ -5,7 +5,9 @@
  * The key is never stored in the repo. Put the service account JSON (raw or base64) in the
  * GSC_SA_KEY_JSON environment variable, then run:
  *
- *   node scripts/gsc-report.mjs [days=90] [rowLimit=250]
+ *   NODE_USE_ENV_PROXY=1 node scripts/gsc-report.mjs [days=90] [rowLimit=250]
+ *
+ * NODE_USE_ENV_PROXY=1 lets Node's fetch use the cloud session's HTTPS proxy (Node 22.21+).
  *
  * Prints the verified sites the account can see, then top queries, top pages and page+query
  * pairs for the property, as JSON on stdout. Uses only Node built-ins.
