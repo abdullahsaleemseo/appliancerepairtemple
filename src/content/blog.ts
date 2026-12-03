@@ -975,6 +975,7 @@ export const posts: Post[] = [
   },
   {
     slug: 'refrigerator-making-noise',
+    image: '/images/blog/refrigerator-making-noise.webp',
     title: 'Refrigerator Making Noise? Which Sounds Are Normal and Which Need a Repair',
     metaTitle: 'Refrigerator Making Noise? Normal vs Problem Sounds | Temple',
     metaDescription: `Buzzing, clicking, squealing or rattling? Learn which fridge sounds are normal, which point to a fan, relay or ice maker, and when to call ${phoneDisplay}.`,
