@@ -21,6 +21,7 @@ export const metadata = pageMetadata({
 const hubLine: Record<string, string> = {
   'refrigerator-leaking-water': "Paper towels and a few hours tell you whether it's the defrost drain, the water line or the door.",
   'refrigerator-not-cooling': 'A cold freezer over a warm fridge side points somewhere very different from both sections warming.',
+  'refrigerator-making-noise': 'A squeal that stops when the freezer opens and a click with no cooling point to two very different parts.',
   'ice-maker-not-working': 'Start with the freezer temperature and the water filter, then work toward the inlet valve that hard water slowly clogs.',
   'washer-not-spinning': "A drum full of water, an off-balance load or a lid that won't lock stops the spin long before a belt or motor does.",
   'washer-not-draining': 'The hose, the pump filter and the standpipe come first, in that order, before anyone opens a panel.',
@@ -33,7 +34,7 @@ const hubLine: Record<string, string> = {
 };
 
 const groups: { id: string; title: string; slugs: string[] }[] = [
-  { id: 'cold', title: 'Refrigerator and ice', slugs: ['refrigerator-leaking-water', 'refrigerator-not-cooling', 'ice-maker-not-working'] },
+  { id: 'cold', title: 'Refrigerator and ice', slugs: ['refrigerator-leaking-water', 'refrigerator-not-cooling', 'refrigerator-making-noise', 'ice-maker-not-working'] },
   { id: 'laundry', title: 'Laundry', slugs: ['washer-not-spinning', 'washer-not-draining', 'dryer-not-heating', 'how-often-clean-dryer-vent'] },
   { id: 'kitchen', title: 'Kitchen', slugs: ['stove-burner-not-working', 'microwave-not-heating', 'dishwasher-drainage-problems'] },
   { id: 'decisions', title: 'Decisions', slugs: ['repair-or-replace-appliance'] },

@@ -169,14 +169,23 @@ export default function RefrigeratorRepairPage() {
       <Section tone="ink" labelledBy="noise-heading">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <SectionHeading id="noise-heading" eyebrow="Noises" title="Refrigerator making loud noise:" accent="which sounds are normal?" dark />
-          <dl className="grid gap-3">
-            {sounds.map(([t, d]) => (
-              <div key={t} className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
-                <dt className="font-display text-[17px] font-bold text-white">{t}</dt>
-                <dd className="mt-1.5 text-[16px] leading-relaxed text-white/75">{d}</dd>
-              </div>
-            ))}
-          </dl>
+          <div>
+            <dl className="grid gap-3">
+              {sounds.map(([t, d]) => (
+                <div key={t} className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+                  <dt className="font-display text-[17px] font-bold text-white">{t}</dt>
+                  <dd className="mt-1.5 text-[16px] leading-relaxed text-white/75">{d}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 text-[16px] leading-relaxed text-white/75">
+              Not sure which one you are hearing? Our{' '}
+              <Link href="/blog/refrigerator-making-noise/" className="font-semibold text-white underline decoration-white/40 underline-offset-4">
+                guide to refrigerator noises
+              </Link>{' '}
+              maps each sound to the part behind it and the checks to try first.
+            </p>
+          </div>
         </div>
       </Section>
 

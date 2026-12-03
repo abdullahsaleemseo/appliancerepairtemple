@@ -38,12 +38,14 @@ const postTools: Record<string, ToolKey[]> = {
   'microwave-not-heating': ['cost', 'symptoms'],
   'washer-not-spinning': ['errorCodes', 'cost'],
   'refrigerator-leaking-water': ['symptoms', 'cost'],
+  'refrigerator-making-noise': ['symptoms', 'maintenance'],
 };
 
 /** Topic groups for the "Keep reading" box. */
 const topicOf: Record<string, 'cold' | 'laundry' | 'kitchen'> = {
   'refrigerator-leaking-water': 'cold',
   'refrigerator-not-cooling': 'cold',
+  'refrigerator-making-noise': 'cold',
   'ice-maker-not-working': 'cold',
   'washer-not-spinning': 'laundry',
   'washer-not-draining': 'laundry',
@@ -67,6 +69,16 @@ type PostCta = {
 
 /** Closing copy for each guide, so every post ends with its own call to action. */
 const postCta: Record<string, PostCta> = {
+  'refrigerator-making-noise': {
+    title: 'Still squealing or',
+    accent: 'clicking?',
+    text: 'If the noise is back after the coils are clean and the fridge is level, a fan motor, start relay or ice maker part is the likely source. Tell us where the sound comes from and',
+    call: 'call',
+    note: 'Fan and coil locations differ by brand and model. Check your owner’s manual before removing the kick plate, and unplug the refrigerator first.',
+    finalTitle: 'Fridge getting loud?',
+    finalAccent: 'Catch it before it quits.',
+    finalText: 'A worn fan that squeals today can leave the fridge warm next week. Call Appliance Repair Temple with the brand, the model number and when the noise happens.',
+  },
   'refrigerator-not-cooling': {
     title: 'Still warm after',
     accent: '24 hours?',
@@ -183,6 +195,7 @@ const postCta: Record<string, PostCta> = {
 const asideLink: Record<string, { before: string; anchor: string; href: string; after: string }> = {
   'refrigerator-leaking-water': { before: 'Leaks that come back after the drain is cleared are handled through ', anchor: 'refrigerator repair in Temple', href: '/refrigerator-repair-temple-tx/', after: '.' },
   'refrigerator-not-cooling': { before: 'Fan, defrost and relay faults like these are part of ', anchor: 'refrigerator repair in Temple', href: '/refrigerator-repair-temple-tx/', after: '.' },
+  'refrigerator-making-noise': { before: 'Fan motors, start relays and ice maker parts are replaced as part of ', anchor: 'refrigerator repair in Temple', href: '/refrigerator-repair-temple-tx/', after: '.' },
   'ice-maker-not-working': { before: 'When the valve or the module has to be replaced, ', anchor: 'ice maker repair in Temple', href: '/ice-maker-repair-temple-tx/', after: ' covers freezer-mounted and door-mounted units alike.' },
   'washer-not-spinning': { before: 'Belts, couplers, locks and motor parts are tested as part of ', anchor: 'washer repair in Temple', href: '/washer-repair-temple-tx/', after: '.' },
   'washer-not-draining': { before: 'Pump, lid lock and control faults are tested as part of ', anchor: 'washer repair in Temple', href: '/washer-repair-temple-tx/', after: '.' },

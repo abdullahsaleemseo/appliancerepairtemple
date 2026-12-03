@@ -974,6 +974,129 @@ export const posts: Post[] = [
     ],
   },
   {
+    slug: 'refrigerator-making-noise',
+    title: 'Refrigerator Making Noise? Which Sounds Are Normal and Which Need a Repair',
+    metaTitle: 'Refrigerator Making Noise? Normal vs Problem Sounds | Temple',
+    metaDescription: `Buzzing, clicking, squealing or rattling? Learn which fridge sounds are normal, which point to a fan, relay or ice maker, and when to call ${phoneDisplay}.`,
+    excerpt:
+      'Most refrigerator sounds are normal: a hum from the compressor, a crack during defrost, a gurgle in the tubing. A new squeal, a grinding rattle or a click with no cooling is different. Here is how to tell them apart and what each one points to.',
+    published: '2026-12-03',
+    updated: '2026-12-03',
+    service: 'refrigerator',
+    sections: [
+      {
+        id: 'quick-answer',
+        heading: 'Is my refrigerator noise normal?',
+        answer:
+          'Usually, yes. Humming, soft clicks, gurgling, cracking and the thud of ice dropping are all sounds a working refrigerator makes. A noise is worth a closer look when it is new, much louder than before, constant, or comes with warm food, frost or water.',
+        paragraphs: [
+          'A refrigerator is full of moving parts. The compressor starts and stops, two fans push air, refrigerant flows through tubing, the defrost heater warms the coil a few times a day, and the ice maker fills and dumps. Each of those makes a sound, and newer high-efficiency models with variable-speed parts can sound different from the refrigerator you had before.',
+          'The trick is to listen for change. You know how your refrigerator usually sounds. A sound you have never heard, or a familiar one that got louder, is the clue. Where it comes from and when it happens tell you most of the rest.',
+        ],
+      },
+      {
+        id: 'normal-sounds',
+        heading: 'Sounds a healthy refrigerator makes',
+        list: [
+          'Humming or a low motor sound. The compressor and fans are running. It runs longer after you load groceries, open the doors often or on hot days.',
+          'A soft click. The control or defrost timer switching the compressor or defrost heater on or off. One click, then quiet or a hum, is normal.',
+          'Gurgling, bubbling or trickling. Refrigerant moving through the tubing, or melt water running to the drain pan after a defrost.',
+          'Cracking or popping. The plastic liner expanding and contracting as temperatures change, most often during defrost or right after installation.',
+          'Sizzling or hissing for a short time. Water dripping onto the warm defrost heater during the defrost cycle.',
+          'A buzz, then a thud or clatter. The ice maker water valve filling, then cubes dropping into the bin.',
+          'A whoosh when you shut the door. Air pressure evening out inside the cabinet.',
+        ],
+      },
+      {
+        id: 'sound-map',
+        heading: 'Problem sounds and what they usually mean',
+        paragraphs: [
+          'These are the noises that tend to bring us out to a Temple kitchen. Note where the sound is coming from before you call. It narrows things down quickly.',
+        ],
+        table: {
+          caption: 'Refrigerator noises, where they come from and the usual cause',
+          head: ['What you hear', 'Where', 'Usual cause'],
+          rows: [
+            ['Squeal, chirp or whine that stops when the freezer door opens', 'Inside the freezer, back wall', 'Evaporator fan motor wearing out, or ice rubbing the fan blade'],
+            ['Rattle, buzz or ticking near the floor', 'Bottom back, behind the kick plate', 'Condenser fan hitting dust or debris, or a loose drain pan'],
+            ['Click every few minutes, no cooling', 'Bottom back, at the compressor', 'Start relay or overload failing, sometimes the compressor itself'],
+            ['Loud hum or buzz that never stops', 'Bottom back', 'Compressor straining, dirty coils or a sealed system problem'],
+            ['Buzz every 15 minutes or so', 'Back of the fridge, near the water line', 'Ice maker turned on with no water supply connected'],
+            ['Grinding or knocking', 'Freezer or ice bin', 'Ice maker or auger motor jammed with ice'],
+            ['Vibration or rattling on the cabinet', 'The whole refrigerator', 'Not level, items on top or something touching the wall'],
+          ],
+        },
+      },
+      {
+        id: 'safe-checks',
+        heading: 'Safe checks you can do in ten minutes',
+        steps: [
+          { title: 'Find the source', text: 'Stand quiet and listen at the freezer, then at the bottom back. Open the freezer door. If a squeal stops when the door opens, the evaporator fan is the source, because most fans pause when the door switch is pressed.' },
+          { title: 'Clear the top and sides', text: 'Take bottles, boxes and small appliances off the top of the refrigerator. Pull it out an inch or two if it touches the wall or cabinets. Many rattles end right there.' },
+          { title: 'Check the level', text: 'Set a level on a shelf, side to side and front to back. Most refrigerators should sit level side to side and tip slightly back so the doors swing shut. Turn the front leveling feet or rollers to adjust, following your owner’s manual.' },
+          { title: 'Look at the ice maker', text: 'If the buzz comes every few minutes and you have no water line hooked up, turn the ice maker off with its switch or bail arm. If the ice bin is jammed with clumps, empty it.' },
+          { title: 'Clean the coils and drain pan area', text: 'Unplug the refrigerator, remove the kick plate and vacuum the condenser coils and the fan area. Make sure the drain pan sits flat in its holder and nothing is touching the fan blade.' },
+        ],
+        after: [
+          'Plug it back in and listen through a full cycle, about 30 to 60 minutes. If the noise is gone, you are done. If it is back, the part making it likely needs a technician.',
+        ],
+      },
+      {
+        id: 'when-noise-matters',
+        heading: 'When a noisy fridge is also a warm fridge',
+        paragraphs: [
+          'A noise on its own is often just a worn fan getting louder. A noise plus a cooling problem needs attention sooner. A squealing evaporator fan that finally stops leaves the fresh-food side warm while the freezer stays cold. A clicking compressor that never starts means both sections warm up. If the temperature is climbing, our guide to a [refrigerator not cooling](/blog/refrigerator-not-cooling/) walks through protecting the food and the next checks.',
+          'Water is another clue. A gurgle followed by a puddle under the crisper drawers usually means the defrost drain is clogged, which is covered in [refrigerator leaking water](/blog/refrigerator-leaking-water/). Grinding near the ice bin with no fresh cubes points to the steps in [ice maker not working](/blog/ice-maker-not-working/).',
+        ],
+      },
+      {
+        id: 'temple-summers',
+        heading: 'Why fridges get louder in a Temple summer',
+        paragraphs: [
+          'In July and August, a refrigerator in a warm Central Texas kitchen runs much longer than it does in winter. More run time means more hum, and worn fan bearings that were quiet in spring often start to squeal once they are running most of the day.',
+          'Garage refrigerators work even harder. If yours only gets loud on the hottest afternoons, mention that when you call. It helps us tell a struggling compressor from a worn fan before we arrive.',
+        ],
+      },
+      {
+        id: 'when-to-call',
+        heading: 'When to call us',
+        paragraphs: [
+          'Call if the noise comes back after the checks above, if a fan squeals or grinds, if the compressor clicks without starting, if the hum never stops, or if the noise comes with warm food, frost on the freezer back wall or water. Fan motors, start relays and ice maker parts are common repairs, and catching a worn fan before it quits can save a load of groceries.',
+          'Before you call, write down the brand and the model number from the label inside the fresh-food section, where the sound comes from and when it happens: all the time, every few minutes, or only when the ice maker runs. That tells our technician which part to check first. You can also read more about [refrigerator repair in Temple](/refrigerator-repair-temple-tx/).',
+        ],
+      },
+    ],
+    safety:
+      'Unplug the refrigerator before removing the kick plate, cleaning the coils or reaching near a fan. Do not chip ice away from a fan blade with a knife or screwdriver. Never open the sealed refrigerant system; that work requires EPA certification.',
+    faqs: [
+      {
+        q: 'Why did my new refrigerator get louder than my old one?',
+        a: 'Many newer models use variable-speed compressors and fans that run longer at lower speeds, and their sounds are different. Popping and cracking are also common in the first few days while the liner settles.',
+      },
+      {
+        q: 'Why does my refrigerator buzz every few minutes?',
+        a: 'If an ice maker is turned on with no water line connected, the water valve buzzes each time it tries to fill. Turn the ice maker off or connect the water. If the water is connected, the valve or ice maker may need checking.',
+      },
+      {
+        q: 'Is a squealing refrigerator dangerous?',
+        a: 'Not usually, but it is a warning. A squeal from the freezer is most often a worn evaporator fan motor. When it fails, the fresh-food section stops getting cold air.',
+      },
+      {
+        q: 'Why is my refrigerator clicking and not cooling?',
+        a: 'A click every few minutes with no cooling usually means the compressor is trying to start and shutting off. The start relay or overload is a common cause and a small part. Sometimes it is the compressor.',
+      },
+      {
+        q: 'Can dirty coils make a refrigerator loud?',
+        a: 'Yes. Dusty condenser coils make the compressor run longer and harder, and dust or debris can get into the condenser fan and make it rattle. Cleaning them is a good first step.',
+      },
+    ],
+    sources: [
+      { name: 'Whirlpool Product Help: refrigerator normal sounds and noises', url: 'https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Product_Info/Product_Assistance/Refrigerator_Normal_Sounds_and_Noises' },
+      { name: 'GE Appliances: refrigerator normal sounds and noises', url: 'https://products.geappliances.com/appliance/gea-support-search-content?contentId=15901' },
+      { name: 'iFixit: refrigerator sounds and causes', url: 'https://www.ifixit.com/Wiki/Refrigerator_Sounds_and_Causes' },
+    ],
+  },
+  {
     slug: 'washer-not-draining',
     image: '/images/blog/washer-not-draining.webp',
     title: 'Washer Not Draining? Safe Checks Before You Call for Repair',
